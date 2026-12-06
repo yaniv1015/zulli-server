@@ -1,0 +1,306 @@
+{
+  "started": "2026-12-06T07:48:55.640Z",
+  "chains": {
+    "shufersal": {
+      "files": 436,
+      "products": 2331486,
+      "promos": 11200,
+      "errors": [],
+      "now": "promo PromoFull7290027600007-006-081-20261206-030000.gz",
+      "nowAt": "2026-12-06T07:51:00.002Z",
+      "promoStores": 9,
+      "deals": 1129,
+      "stores": 426,
+      "heapMB": 422
+    },
+    "yeshhesed": {
+      "splitFrom": "shufersal",
+      "stores": 22,
+      "products": 145966,
+      "promos": 2849,
+      "errors": [],
+      "deals": 2471
+    },
+    "rami": {
+      "files": 97,
+      "products": 932118,
+      "promos": 10156,
+      "errors": [],
+      "now": "promo PromoFull7290058140886-001-006-20261206-001109.gz",
+      "nowAt": "2026-12-06T07:54:33.773Z",
+      "promoStores": 6,
+      "deals": 1918,
+      "stores": 90,
+      "heapMB": 377
+    },
+    "yochananof": {
+      "files": 55,
+      "products": 482789,
+      "promos": 7656,
+      "errors": [],
+      "now": "promo PromoFull7290803800003-000-009-20261206-004034.gz",
+      "nowAt": "2026-12-06T07:55:53.516Z",
+      "promoStores": 6,
+      "deals": 3815,
+      "stores": 48,
+      "heapMB": 418
+    },
+    "carrefour": {
+      "files": 0,
+      "products": 0,
+      "promos": 0,
+      "errors": [
+        "fetch failed"
+      ],
+      "now": "list",
+      "nowAt": "2026-12-06T07:56:20.292Z",
+      "keptPrevious": {
+        "prevProducts": 22781,
+        "newProducts": 0,
+        "storesPriced": 0,
+        "prevBranches": 147,
+        "newBranches": 0
+      }
+    },
+    "osherad": {
+      "files": 31,
+      "products": 146529,
+      "promos": 4841,
+      "errors": [],
+      "now": "promo PromoFull7290103152017-001-010-20261206-080115.gz",
+      "nowAt": "2026-12-06T07:57:34.489Z",
+      "promoStores": 6,
+      "deals": 1732,
+      "stores": 24,
+      "heapMB": 245
+    },
+    "tivtaam": {
+      "files": 61,
+      "products": 577512,
+      "promos": 13690,
+      "errors": [],
+      "now": "promo PromoFull7290873255550-000-006-20261206-004004.gz",
+      "nowAt": "2026-12-06T07:59:26.995Z",
+      "promoStores": 6,
+      "deals": 7936,
+      "stores": 54,
+      "heapMB": 834
+    },
+    "keshet": {
+      "files": 34,
+      "products": 311755,
+      "promos": 13467,
+      "errors": [],
+      "now": "promo PromoFull7290785400000-002-202612060011.gz",
+      "nowAt": "2026-12-06T08:04:39.391Z",
+      "promoStores": 6,
+      "deals": 7292,
+      "stores": 27,
+      "heapMB": 295
+    },
+    "stopmarket": {
+      "files": 18,
+      "products": 165078,
+      "promos": 14311,
+      "errors": [],
+      "now": "promo PromoFull7290639000004-001-007-20261206-010800.gz",
+      "nowAt": "2026-12-06T08:08:12.126Z",
+      "promoStores": 6,
+      "deals": 7223,
+      "stores": 11,
+      "heapMB": 440
+    },
+    "freshmarket": {
+      "files": 51,
+      "products": 395750,
+      "promos": 6116,
+      "errors": [],
+      "now": "promo PromoFull7290876100000-001-010-20261206-001308.gz",
+      "nowAt": "2026-12-06T08:12:25.672Z",
+      "promoStores": 6,
+      "deals": 240,
+      "stores": 44,
+      "heapMB": 291
+    },
+    "polizer": {
+      "files": 15,
+      "products": 109008,
+      "promos": 7657,
+      "errors": [],
+      "now": "promo PromoFull7291059100008-001-008-20261206-001120.gz",
+      "nowAt": "2026-12-06T08:13:40.878Z",
+      "promoStores": 6,
+      "deals": 3554,
+      "stores": 8,
+      "heapMB": 515
+    },
+    "dabach": {
+      "files": 13,
+      "products": 97120,
+      "promos": 12145,
+      "errors": [],
+      "now": "promo PromoFull7290526500006-001-019-20261206-001135.gz",
+      "nowAt": "2026-12-06T08:14:30.430Z",
+      "promoStores": 6,
+      "deals": 3685,
+      "stores": 6,
+      "heapMB": 606
+    },
+    "doralon": {
+      "files": 162,
+      "products": 525121,
+      "promos": 4210,
+      "errors": [],
+      "now": "promo PromoFull7290492000005-001-404-20261206-075351.gz",
+      "nowAt": "2026-12-06T08:18:01.501Z",
+      "promoStores": 6,
+      "deals": 2373,
+      "stores": 155,
+      "heapMB": 469
+    },
+    "kingstore": {
+      "files": 55,
+      "products": 192473,
+      "promos": 2204,
+      "errors": [],
+      "now": "promo PromoFull7290058108879-000-007-20261206-040638.GZ",
+      "nowAt": "2026-12-06T08:19:05.077Z",
+      "promoStores": 6,
+      "deals": 1551,
+      "stores": 48,
+      "heapMB": 587
+    },
+    "maayan": {
+      "files": 45,
+      "products": 108501,
+      "promos": 2532,
+      "errors": [],
+      "now": "promo PromoFull7290058159628-000-007-20261206-030340.GZ",
+      "nowAt": "2026-12-06T08:19:51.942Z",
+      "promoStores": 6,
+      "deals": 1809,
+      "stores": 38,
+      "heapMB": 414
+    },
+    "shefa": {
+      "files": 29,
+      "products": 61917,
+      "promos": 2552,
+      "errors": [],
+      "now": "promo PromoFull7290058134977-000-017-20261206-050734.GZ",
+      "nowAt": "2026-12-06T08:20:24.880Z",
+      "promoStores": 6,
+      "deals": 1631,
+      "stores": 22,
+      "heapMB": 938
+    },
+    "supersapir": {
+      "files": 99,
+      "products": 344052,
+      "promos": 3409,
+      "errors": [],
+      "now": "promo PromoFull7290058156016-002-017-20261206-053235.GZ",
+      "nowAt": "2026-12-06T08:22:06.863Z",
+      "promoStores": 6,
+      "deals": 2117,
+      "stores": 92,
+      "heapMB": 1226
+    },
+    "shukhayir": {
+      "files": 32,
+      "products": 99599,
+      "promos": 5340,
+      "errors": [],
+      "now": "promo PromoFull7290058148776-000-005-20261206-050414.GZ",
+      "nowAt": "2026-12-06T08:22:46.009Z",
+      "promoStores": 6,
+      "deals": 3596,
+      "stores": 25,
+      "heapMB": 808
+    },
+    "zolbegadol": {
+      "files": 41,
+      "products": 146427,
+      "promos": 3576,
+      "errors": [],
+      "now": "promo PromoFull7290058173198-000-011-20261206-040441.GZ",
+      "nowAt": "2026-12-06T08:23:35.019Z",
+      "promoStores": 6,
+      "deals": 3225,
+      "stores": 34,
+      "heapMB": 343
+    },
+    "bareket": {
+      "files": 21,
+      "products": 79973,
+      "promos": 4614,
+      "errors": [],
+      "now": "promo PromoFull7290875100001-002-060-20261206-040748.GZ",
+      "nowAt": "2026-12-06T08:24:05.764Z",
+      "promoStores": 6,
+      "deals": 3302,
+      "stores": 14,
+      "heapMB": 858
+    },
+    "goodpharm": {
+      "files": 91,
+      "products": 273483,
+      "promos": 1744,
+      "errors": [],
+      "now": "promo PromoFull7290058197699-000-129-20261206-040315.GZ",
+      "nowAt": "2026-12-06T08:25:36.243Z",
+      "promoStores": 6,
+      "deals": 1175,
+      "stores": 84,
+      "heapMB": 839
+    },
+    "citymarket": {
+      "files": 34,
+      "products": 97087,
+      "promos": 737,
+      "errors": [],
+      "now": "promo PromoFull7290058288090-000-019-20261206-030316.GZ",
+      "nowAt": "2026-12-06T08:26:16.644Z",
+      "promoStores": 6,
+      "deals": 930,
+      "stores": 27,
+      "heapMB": 472
+    },
+    "meshnat": {
+      "files": 9,
+      "products": 17826,
+      "promos": 869,
+      "errors": [],
+      "now": "promo PromoFull7290058289400-000-004-20261206-020406.GZ",
+      "nowAt": "2026-12-06T08:26:34.988Z",
+      "promoStores": 4,
+      "deals": 992,
+      "stores": 4,
+      "heapMB": 1166
+    },
+    "wolt": {
+      "files": 44,
+      "products": 173119,
+      "promos": 638,
+      "errors": [],
+      "now": "promo PromoFull7290058249350-000-041-20261206-000032.gz",
+      "nowAt": "2026-12-06T08:27:13.086Z",
+      "promoStores": 6,
+      "deals": 796,
+      "stores": 37,
+      "heapMB": 1223
+    },
+    "victory": {
+      "files": 0,
+      "products": 0,
+      "promos": 0,
+      "errors": [
+        "ויקטורי: השרת שלהם לא עונה מחוץ לישראל (fetch failed)"
+      ],
+      "now": "list",
+      "nowAt": "2026-12-06T07:56:01.745Z"
+    }
+  },
+  "totalProducts": 169796,
+  "finished": "2026-12-06T08:27:20.413Z"
+}
