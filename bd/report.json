@@ -1,0 +1,233 @@
+{
+  "started": "2026-12-11T20:12:29.491Z",
+  "basedOn": "2026-12-11T07:39:22.224Z",
+  "chains": {
+    "rami": {
+      "files": 99,
+      "stores": 99,
+      "withDiff": 99,
+      "errors": [],
+      "listSeconds": 5,
+      "listed": 99,
+      "heapMB": 1556
+    },
+    "yochananof": {
+      "files": 47,
+      "stores": 47,
+      "withDiff": 47,
+      "errors": [],
+      "listSeconds": 1,
+      "listed": 47,
+      "heapMB": 1959
+    },
+    "victory": {
+      "files": 0,
+      "stores": 0,
+      "withDiff": 0,
+      "errors": [
+        "ויקטורי: השרת שלהם לא עונה מחוץ לישראל (fetch failed)"
+      ],
+      "heapMB": 1963
+    },
+    "carrefour": {
+      "files": 0,
+      "stores": 0,
+      "withDiff": 0,
+      "errors": [
+        "fetch failed"
+      ],
+      "heapMB": 1648
+    },
+    "osherad": {
+      "files": 24,
+      "stores": 24,
+      "withDiff": 24,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 24,
+      "heapMB": 1770
+    },
+    "tivtaam": {
+      "files": 53,
+      "stores": 53,
+      "withDiff": 53,
+      "errors": [],
+      "listSeconds": 1,
+      "listed": 53,
+      "heapMB": 3249
+    },
+    "keshet": {
+      "files": 27,
+      "stores": 27,
+      "withDiff": 27,
+      "errors": [],
+      "listSeconds": 1,
+      "listed": 27,
+      "heapMB": 3496
+    },
+    "stopmarket": {
+      "files": 1,
+      "stores": 1,
+      "withDiff": 1,
+      "errors": [
+        "PromoFull7290639000004-001-005-20261211-010858.gz: Cannot create a string longer than 0x1fffffe8 characters",
+        "PromoFull7290639000004-001-004-20261211-011557.gz: Cannot create a string longer than 0x1fffffe8 characters",
+        "PromoFull7290639000004-001-002-20261211-011232.gz: Cannot create a Buffer larger than 629145600 bytes",
+        "PromoFull7290639000004-001-007-20261211-010835.gz: Cannot create a string longer than 0x1fffffe8 characters",
+        "PromoFull7290639000004-001-006-20261211-011022.gz: Cannot create a string longer than 0x1fffffe8 characters",
+        "PromoFull7290639000004-001-010-20261211-001602.gz: Cannot create a string longer than 0x1fffffe8 characters",
+        "PromoFull7290639000004-001-008-20261211-001742.gz: The operation was aborted due to timeout",
+        "PromoFull7290639000004-001-011-20261211-001622.gz: The operation was aborted due to timeout",
+        "PromoFull7290639000004-001-012-20261211-001611.gz: The operation was aborted due to timeout"
+      ],
+      "listSeconds": 1,
+      "listed": 10,
+      "heapMB": 4297
+    },
+    "freshmarket": {
+      "files": 48,
+      "stores": 48,
+      "withDiff": 48,
+      "errors": [],
+      "listSeconds": 5,
+      "listed": 48,
+      "heapMB": 4461
+    },
+    "polizer": {
+      "files": 8,
+      "stores": 8,
+      "withDiff": 8,
+      "errors": [],
+      "listSeconds": 2,
+      "listed": 8,
+      "heapMB": 4556
+    },
+    "dabach": {
+      "files": 6,
+      "stores": 6,
+      "withDiff": 6,
+      "errors": [],
+      "listSeconds": 2,
+      "listed": 6,
+      "heapMB": 4692
+    },
+    "doralon": {
+      "files": 157,
+      "stores": 157,
+      "withDiff": 157,
+      "errors": [],
+      "listSeconds": 4,
+      "listed": 157,
+      "heapMB": 5191
+    },
+    "kingstore": {
+      "files": 29,
+      "stores": 29,
+      "withDiff": 29,
+      "errors": [],
+      "listSeconds": 4,
+      "listed": 29,
+      "heapMB": 4878
+    },
+    "maayan": {
+      "files": 38,
+      "stores": 38,
+      "withDiff": 38,
+      "errors": [],
+      "listSeconds": 15,
+      "listed": 38,
+      "heapMB": 4977
+    },
+    "shefa": {
+      "files": 22,
+      "stores": 22,
+      "withDiff": 22,
+      "errors": [],
+      "listSeconds": 15,
+      "listed": 22,
+      "heapMB": 5036
+    },
+    "supersapir": {
+      "files": 78,
+      "stores": 78,
+      "withDiff": 78,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 78,
+      "heapMB": 5298
+    },
+    "shukhayir": {
+      "files": 26,
+      "stores": 26,
+      "withDiff": 26,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 26,
+      "heapMB": 5265
+    },
+    "zolbegadol": {
+      "files": 35,
+      "stores": 35,
+      "withDiff": 35,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 35,
+      "heapMB": 5390
+    },
+    "bareket": {
+      "files": 15,
+      "stores": 15,
+      "withDiff": 15,
+      "errors": [],
+      "listSeconds": 2,
+      "listed": 15,
+      "heapMB": 5466
+    },
+    "goodpharm": {
+      "files": 84,
+      "stores": 84,
+      "withDiff": 84,
+      "errors": [],
+      "listSeconds": 4,
+      "listed": 84,
+      "heapMB": 5649
+    },
+    "citymarket": {
+      "files": 33,
+      "stores": 33,
+      "withDiff": 33,
+      "errors": [],
+      "listSeconds": 5,
+      "listed": 33,
+      "heapMB": 5678
+    },
+    "meshnat": {
+      "files": 4,
+      "stores": 4,
+      "withDiff": 4,
+      "errors": [],
+      "listSeconds": 13,
+      "listed": 4,
+      "heapMB": 5693
+    },
+    "wolt": {
+      "files": 37,
+      "stores": 37,
+      "withDiff": 37,
+      "errors": [],
+      "listSeconds": 2,
+      "listed": 37,
+      "heapMB": 5593
+    },
+    "shufersal": {
+      "files": 417,
+      "stores": 417,
+      "withDiff": 417,
+      "errors": [],
+      "listSeconds": 0,
+      "listed": 417,
+      "heapMB": 8930
+    }
+  },
+  "finished": "2026-12-11T20:21:57.415Z"
+}
