@@ -1,0 +1,234 @@
+{
+  "started": "2026-12-19T09:40:35.150Z",
+  "basedOn": "2026-12-19T00:39:12.180Z",
+  "chains": {
+    "rami": {
+      "files": 98,
+      "stores": 98,
+      "withDiff": 98,
+      "errors": [],
+      "listSeconds": 31,
+      "listed": 98,
+      "heapMB": 921
+    },
+    "yochananof": {
+      "files": 47,
+      "stores": 47,
+      "withDiff": 47,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 47,
+      "heapMB": 913
+    },
+    "victory": {
+      "files": 0,
+      "stores": 0,
+      "withDiff": 0,
+      "errors": [
+        "ויקטורי: השרת שלהם לא עונה מחוץ לישראל (fetch failed)"
+      ],
+      "heapMB": 914
+    },
+    "carrefour": {
+      "files": 0,
+      "stores": 0,
+      "withDiff": 0,
+      "errors": [
+        "fetch failed"
+      ],
+      "heapMB": 912
+    },
+    "osherad": {
+      "files": 22,
+      "stores": 22,
+      "withDiff": 22,
+      "errors": [],
+      "listSeconds": 5,
+      "listed": 22,
+      "heapMB": 1026
+    },
+    "tivtaam": {
+      "files": 54,
+      "stores": 54,
+      "withDiff": 54,
+      "errors": [],
+      "listSeconds": 9,
+      "listed": 54,
+      "heapMB": 1037
+    },
+    "keshet": {
+      "files": 26,
+      "stores": 26,
+      "withDiff": 26,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 26,
+      "heapMB": 1080
+    },
+    "stopmarket": {
+      "files": 1,
+      "stores": 1,
+      "withDiff": 1,
+      "errors": [
+        "PromoFull7290639000004-001-002-20261219-010846.gz.locked: The operation was aborted due to timeout",
+        "PromoFull7290639000004-001-003-20261219-011115.gz.locked: The operation was aborted due to timeout",
+        "PromoFull7290639000004-001-004-20261219-010857.gz.locked: The operation was aborted due to timeout",
+        "PromoFull7290639000004-001-005-20261219-010936.gz.locked: The operation was aborted due to timeout",
+        "PromoFull7290639000004-001-006-20261219-013700.gz.locked: The operation was aborted due to timeout",
+        "PromoFull7290639000004-001-007-20261219-010807.gz.locked: The operation was aborted due to timeout",
+        "PromoFull7290639000004-001-008-20261219-001712.gz.locked: The operation was aborted due to timeout",
+        "PromoFull7290639000004-001-010-20261219-001528.gz.locked: The operation was aborted due to timeout",
+        "PromoFull7290639000004-001-011-20261219-001646.gz.locked: The operation was aborted due to timeout",
+        "PromoFull7290639000004-001-012-20261219-001600.gz.locked: The operation was aborted due to timeout"
+      ],
+      "listSeconds": 4,
+      "listed": 11,
+      "heapMB": 1019
+    },
+    "freshmarket": {
+      "files": 45,
+      "stores": 45,
+      "withDiff": 45,
+      "errors": [],
+      "listSeconds": 6,
+      "listed": 45,
+      "heapMB": 1088
+    },
+    "polizer": {
+      "files": 8,
+      "stores": 8,
+      "withDiff": 8,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 8,
+      "heapMB": 1041
+    },
+    "dabach": {
+      "files": 6,
+      "stores": 6,
+      "withDiff": 6,
+      "errors": [],
+      "listSeconds": 5,
+      "listed": 6,
+      "heapMB": 1073
+    },
+    "doralon": {
+      "files": 156,
+      "stores": 156,
+      "withDiff": 156,
+      "errors": [],
+      "listSeconds": 6,
+      "listed": 156,
+      "heapMB": 1086
+    },
+    "kingstore": {
+      "files": 29,
+      "stores": 29,
+      "withDiff": 29,
+      "errors": [],
+      "listSeconds": 4,
+      "listed": 29,
+      "heapMB": 1103
+    },
+    "maayan": {
+      "files": 38,
+      "stores": 38,
+      "withDiff": 38,
+      "errors": [],
+      "listSeconds": 4,
+      "listed": 38,
+      "heapMB": 1200
+    },
+    "shefa": {
+      "files": 22,
+      "stores": 22,
+      "withDiff": 22,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 22,
+      "heapMB": 1202
+    },
+    "supersapir": {
+      "files": 130,
+      "stores": 130,
+      "withDiff": 130,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 130,
+      "heapMB": 1393
+    },
+    "shukhayir": {
+      "files": 26,
+      "stores": 26,
+      "withDiff": 26,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 26,
+      "heapMB": 1456
+    },
+    "zolbegadol": {
+      "files": 35,
+      "stores": 35,
+      "withDiff": 35,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 35,
+      "heapMB": 1581
+    },
+    "bareket": {
+      "files": 15,
+      "stores": 15,
+      "withDiff": 15,
+      "errors": [],
+      "listSeconds": 2,
+      "listed": 15,
+      "heapMB": 1646
+    },
+    "goodpharm": {
+      "files": 84,
+      "stores": 84,
+      "withDiff": 84,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 84,
+      "heapMB": 1825
+    },
+    "citymarket": {
+      "files": 33,
+      "stores": 33,
+      "withDiff": 33,
+      "errors": [],
+      "listSeconds": 4,
+      "listed": 33,
+      "heapMB": 1848
+    },
+    "meshnat": {
+      "files": 4,
+      "stores": 4,
+      "withDiff": 4,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 4,
+      "heapMB": 1858
+    },
+    "wolt": {
+      "files": 37,
+      "stores": 37,
+      "withDiff": 37,
+      "errors": [],
+      "listSeconds": 1,
+      "listed": 37,
+      "heapMB": 1790
+    },
+    "shufersal": {
+      "files": 417,
+      "stores": 417,
+      "withDiff": 417,
+      "errors": [],
+      "listSeconds": 0,
+      "listed": 417,
+      "heapMB": 5288
+    }
+  },
+  "finished": "2026-12-19T09:58:42.042Z"
+}
