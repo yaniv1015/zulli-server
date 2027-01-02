@@ -1,0 +1,223 @@
+{
+  "started": "2027-01-02T10:54:55.877Z",
+  "basedOn": "2027-01-02T06:42:51.726Z",
+  "chains": {
+    "rami": {
+      "files": 97,
+      "stores": 97,
+      "withDiff": 97,
+      "errors": [],
+      "listSeconds": 11,
+      "listed": 97,
+      "heapMB": 1329
+    },
+    "yochananof": {
+      "files": 47,
+      "stores": 47,
+      "withDiff": 47,
+      "errors": [],
+      "listSeconds": 9,
+      "listed": 47,
+      "heapMB": 1622
+    },
+    "victory": {
+      "files": 0,
+      "stores": 0,
+      "withDiff": 0,
+      "errors": [
+        "ויקטורי: השרת שלהם לא עונה מחוץ לישראל (fetch failed)"
+      ],
+      "heapMB": 1550
+    },
+    "carrefour": {
+      "files": 0,
+      "stores": 0,
+      "withDiff": 0,
+      "errors": [
+        "fetch failed"
+      ],
+      "heapMB": 1550
+    },
+    "osherad": {
+      "files": 24,
+      "stores": 24,
+      "withDiff": 24,
+      "errors": [],
+      "listSeconds": 5,
+      "listed": 24,
+      "heapMB": 1658
+    },
+    "tivtaam": {
+      "files": 54,
+      "stores": 54,
+      "withDiff": 54,
+      "errors": [],
+      "listSeconds": 2,
+      "listed": 54,
+      "heapMB": 2105
+    },
+    "keshet": {
+      "files": 26,
+      "stores": 26,
+      "withDiff": 26,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 26,
+      "heapMB": 2320
+    },
+    "stopmarket": {
+      "files": 0,
+      "stores": 0,
+      "withDiff": 0,
+      "errors": [
+        "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+      ],
+      "heapMB": 2326
+    },
+    "freshmarket": {
+      "files": 58,
+      "stores": 58,
+      "withDiff": 58,
+      "errors": [],
+      "listSeconds": 6,
+      "listed": 58,
+      "heapMB": 2287
+    },
+    "polizer": {
+      "files": 8,
+      "stores": 8,
+      "withDiff": 8,
+      "errors": [],
+      "listSeconds": 15,
+      "listed": 8,
+      "heapMB": 2337
+    },
+    "dabach": {
+      "files": 6,
+      "stores": 6,
+      "withDiff": 6,
+      "errors": [],
+      "listSeconds": 5,
+      "listed": 6,
+      "heapMB": 2420
+    },
+    "doralon": {
+      "files": 156,
+      "stores": 156,
+      "withDiff": 156,
+      "errors": [],
+      "listSeconds": 7,
+      "listed": 156,
+      "heapMB": 2644
+    },
+    "kingstore": {
+      "files": 29,
+      "stores": 29,
+      "withDiff": 29,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 29,
+      "heapMB": 2718
+    },
+    "maayan": {
+      "files": 38,
+      "stores": 38,
+      "withDiff": 38,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 38,
+      "heapMB": 2828
+    },
+    "shefa": {
+      "files": 22,
+      "stores": 22,
+      "withDiff": 22,
+      "errors": [],
+      "listSeconds": 2,
+      "listed": 22,
+      "heapMB": 2691
+    },
+    "supersapir": {
+      "files": 130,
+      "stores": 130,
+      "withDiff": 130,
+      "errors": [],
+      "listSeconds": 2,
+      "listed": 130,
+      "heapMB": 2871
+    },
+    "shukhayir": {
+      "files": 26,
+      "stores": 26,
+      "withDiff": 26,
+      "errors": [],
+      "listSeconds": 2,
+      "listed": 26,
+      "heapMB": 2996
+    },
+    "zolbegadol": {
+      "files": 35,
+      "stores": 35,
+      "withDiff": 35,
+      "errors": [],
+      "listSeconds": 2,
+      "listed": 35,
+      "heapMB": 3116
+    },
+    "bareket": {
+      "files": 15,
+      "stores": 15,
+      "withDiff": 15,
+      "errors": [],
+      "listSeconds": 1,
+      "listed": 15,
+      "heapMB": 3084
+    },
+    "goodpharm": {
+      "files": 83,
+      "stores": 83,
+      "withDiff": 83,
+      "errors": [],
+      "listSeconds": 2,
+      "listed": 83,
+      "heapMB": 3271
+    },
+    "citymarket": {
+      "files": 33,
+      "stores": 33,
+      "withDiff": 33,
+      "errors": [],
+      "listSeconds": 3,
+      "listed": 33,
+      "heapMB": 3309
+    },
+    "meshnat": {
+      "files": 4,
+      "stores": 4,
+      "withDiff": 4,
+      "errors": [],
+      "listSeconds": 2,
+      "listed": 4,
+      "heapMB": 3325
+    },
+    "wolt": {
+      "files": 37,
+      "stores": 37,
+      "withDiff": 37,
+      "errors": [],
+      "listSeconds": 1,
+      "listed": 37,
+      "heapMB": 3226
+    },
+    "shufersal": {
+      "files": 419,
+      "stores": 419,
+      "withDiff": 419,
+      "errors": [],
+      "listSeconds": 0,
+      "listed": 419,
+      "heapMB": 5296
+    }
+  },
+  "finished": "2027-01-02T11:07:23.521Z"
+}
